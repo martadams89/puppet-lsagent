@@ -4,7 +4,7 @@
 #
 class lsagent::install {
 
-  if ! $::lsagent_path {
+  if ! $facts['lsagent_path'] {
 
     file { '/tmp/lsagentinstall.sh':
       ensure  => present,
